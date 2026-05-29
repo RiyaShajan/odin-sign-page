@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Access Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Left Panel -->
+        <div class="left-panel">
+            <div class="logo-box">
+                <img src="odin-lined.png" alt="Cyber Logo">
+                <h1>CYBER</h1>
+            </div>
+        </div>
+
+        <!-- Right Panel -->
+        <div class="right-panel">
+
+            <div class="intro">
+                <p>SECURE ACCESS GATEWAY</p>
+                <p>Authorized personnel only. Authenticate to enter the protected cyber network.</p>
+            </div>
+
+            <form id="signup-form">
+                <h2>Initialize Access</h2>
+
+                <div class="form-grid">
+
+                    <div>
+                        <label for="first-name">FIRST NAME</label>
+                        <input type="text" id="first-name" required>
+                    </div>
+
+                    <div>
+                        <label for="last-name">LAST NAME</label>
+                        <input type="text" id="last-name" required>
+                    </div>
+
+                    <div>
+                        <label for="email">EMAIL</label>
+                        <input type="email" id="email" required>
+                    </div>
+
+                    <div>
+                        <label for="phone">PHONE NUMBER</label>
+                        <input type="tel" id="phone">
+                    </div>
+
+                    <div>
+                        <label for="password">PASSWORD</label>
+                        <input type="password" id="password" required>
+                    </div>
+
+                    <div>
+                        <label for="confirm-password">CONFIRM PASSWORD</label>
+                        <input type="password" id="confirm-password" required>
+                        <p class="error-message"></p>
+                    </div>
+
+                </div>
+
+                <div class="bottom">
+                    <button type="submit">INITIALIZE ACCESS</button>
+                    <p>Already authenticated? <a href="#">Enter system</a></p>
+                </div>
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
