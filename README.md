@@ -1,38 +1,13 @@
-# Sign-Up Form Project
+# Cyber Access Portal 🔐
 
-A responsive sign-up form webpage built as part of **The Odin Project** curriculum.
+A futuristic cybersecurity-themed sign-up page built as part of **The Odin Project** sign-up form project.
 
-## 📌 Project Overview
-
-This project focuses on practicing:
-
-- HTML form structure
-- CSS layout using Flexbox
-- Form styling
-- Input validation states
-- Background images and overlays
-- Git & GitHub workflow
+This project reimagines the original Odin sign-up page with a **dark cyberpunk security portal aesthetic**, featuring neon green glowing effects, secure authentication styling, and password validation.
 
 ---
 
-## 🎯 Features
+## 🚀 Live Demo
 
-- Split-screen layout
-- Full-height background image
-- Transparent logo overlay
-- Styled sign-up form
-- Input focus effects
-- Invalid input border styling
-- Custom create account button
+(Add your deployed project link here)
 
----
-
-## 🛠️ Built With
-
-- HTML5
-- CSS3
-- Git
-
----
-
-## 📂 Project Structure
+Example: https://odin-signin-form.vercel.app/
